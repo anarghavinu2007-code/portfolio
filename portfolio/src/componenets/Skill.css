@@ -1,0 +1,33 @@
+
+.skill {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fc;
+    color: #333;
+}
+
+.skill h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.skill h2 {
+    color: #555;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    background-color: white;
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}

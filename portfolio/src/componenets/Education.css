@@ -1,0 +1,47 @@
+
+.education {
+    min-height: 100vh;
+    padding: 60px 20px;
+    background: #f8f7fc;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.education h1 {
+    font-size: 36px;
+    color: #554477;
+    margin-bottom: 40px;
+}
+
+.edu-item {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e8e1f2;
+}
+
+.edu-item h2 {
+    color: #8064a8;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.edu-item p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.edu-item:hover {
+    border-color: #b9a5d8;
+    transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+    .education h1 {
+        font-size: 28px;
+    }
+}

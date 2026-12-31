@@ -1,0 +1,71 @@
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main heading */
+.home h1 {
+    font-size: 42px;
+    color: #3b246b;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Subheading */
+.home h2 {
+    font-size: 25px;
+    color: #5b3b91;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+.home p {
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Profile image */
+.home img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.home img:hover {
+    transform: scale(1.08);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .home h2 {
+        font-size: 21px;
+    }
+
+    .home p {
+        font-size: 15px;
+    }
+
+    .home img {
+        width: 180px;
+        height: 180px;
+    }
+}

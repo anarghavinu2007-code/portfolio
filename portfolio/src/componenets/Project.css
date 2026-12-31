@@ -1,0 +1,49 @@
+
+.project {
+    min-height: 100vh;
+    padding: 70px 20px;
+    background: #fdfcfb;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.project h1 {
+    color: #333;
+    font-size: 34px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.project-item {
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 5px;
+    border-top: 3px solid #9b83c5;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.project-item h2 {
+    color: #9b83c5;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.project-item p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .project h1 {
+        font-size: 28px;
+    }
+
+    .project-item {
+        padding: 22px;
+    }
+}
+
