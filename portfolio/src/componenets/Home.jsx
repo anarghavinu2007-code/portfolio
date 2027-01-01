@@ -27,7 +27,7 @@ function Home() {
             </div>
 
             <div className="home-image">
-                <img src="/images/Anargha.jpg" alt="Anargha" />
+                <img src="/images/Anargha.jpeg" alt="Anargha" />
             </div>
 
         </section>
