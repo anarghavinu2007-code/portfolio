@@ -9,11 +9,11 @@ function Navbar() {
 
                 <div className="nav-links">
                     <Link to="/">Home</Link>
-                    <Link to="/about">About</Link>
-                    <Link to="/education">Education</Link>
-                    <Link to="/skill">Skill</Link>
-                    <Link to="/project">Project</Link>
-                    <Link to="/contact">Contact</Link>
+                    <Link to="/About">About</Link>
+                    <Link to="/Education">Education</Link>
+                    <Link to="/Skill">Skill</Link>
+                    <Link to="/Project">Project</Link>
+                    <Link to="/Contact">Contact</Link>
                 </div>
             </nav>
         </div>
