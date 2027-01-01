@@ -14,6 +14,7 @@ function Skill() {
             <p>Communication</p>
             <p>Teamwork</p>
             <p>Problem Solving</p>
+            <p>Time Management</p>
         </div>
     );
 }

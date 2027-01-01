@@ -1,9 +1,9 @@
-import Home from "./componenets/home.jsx";
-import About from "./componenets/about.jsx";
-import Education from "./componenets/education.jsx";
-import Skill from "./componenets/skill.jsx";
-import Project from "./componenets/project.jsx";
-import Contact from "./componenets/contact.jsx";
+import Home from "./componenets/Home.jsx";
+import About from "./componenets/About.jsx";
+import Education from "./componenets/Education.jsx";
+import Skill from "./componenets/Skill.jsx";
+import Project from "./componenets/Project.jsx";
+import Contact from "./componenets/Contact.jsx";
 import{ BrowserRouter,Routes,Route }from 'react-router-dom'
 import Navbar from"./components/navbar.jsx";
 

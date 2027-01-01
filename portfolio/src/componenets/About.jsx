@@ -1,16 +1,25 @@
- function Home() {
+
+function About() {
     return (
-        <section className="home">
-            <h1>Hello, Anargha 👋</h1>
-            <h2>BCA Student</h2>
+        <div>
+            <h1>About Me</h1>
+
+            <h2>Hello, I'm Anargha</h2>
+
             <p>
-                I am a BCA student passionate about
-                web development and technology.
-                I enjoy learning new skills and
-                creating beautiful websites.
+                I am a BCA student with an interest in
+                web development and programming.
+                I enjoy learning new technologies
+                and creating creative websites.
             </p>
-        </section>
+
+            <h2>My Interests</h2>
+
+            <p>Web Development</p>
+            <p>Programming</p>
+            <p>Designing</p>
+        </div>
     );
 }
 
-export default Home;
+export default About;
