@@ -1,33 +1,121 @@
-
-.skill {
-    padding: 30px;
+.skill-container {
+    min-height: 100vh;
+    background-color: #f8fafc;
+    padding: 60px 10%;
     font-family: Arial, sans-serif;
-    background-color: #f8f9fc;
-    color: #333;
 }
 
-.skill h1 {
+.skill-container h1 {
     text-align: center;
-    color: #222;
-    margin-bottom: 30px;
+    color: #1e293b;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
-.skill h2 {
-    color: #555;
-    font-size: 20px;
-    margin-top: 25px;
+.skill-description {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 40px;
+    font-size: 16px;
 }
 
-.skill-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+.skill-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 900px;
+    margin: auto;
 }
 
-.skill-list span {
+.skill-box {
     background-color: white;
-    padding: 10px 20px;
-    border: 1px solid #ddd;
-    border-radius: 6px;
-    font-size: 14px;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.skill-box h2 {
+    color: #0284c7;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.skill-item {
+    margin-bottom: 22px;
+}
+
+.skill-item h3 {
+    color: #334155;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.skill-bar {
+    height: 9px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-bar div {
+    height: 100%;
+    background-color: #0284c7;
+    border-radius: 10px;
+}
+
+.html {
+    width: 90%;
+}
+
+.css {
+    width: 85%;
+}
+
+.javascript {
+    width: 70%;
+}
+
+.react {
+    width: 65%;
+}
+
+/* Soft Skills */
+
+.soft-skill {
+    background-color: #f0f9ff;
+    color: #0369a1;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    font-size: 15px;
+    border-left: 4px solid #38bdf8;
+    transition: 0.3s;
+}
+
+.soft-skill:hover {
+    background-color: #e0f2fe;
+    transform: translateX(5px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .skill-container {
+        padding: 40px 20px;
+    }
+
+    .skill-container h1 {
+        font-size: 30px;
+    }
+
+    .skill-content {
+        grid-template-columns: 1fr;
+    }
+
 }

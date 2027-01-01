@@ -1,60 +1,104 @@
-
-.home {
+.about-container {
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    background-color: #f8fafc;
+    padding: 60px 10%;
+    font-family: Arial, sans-serif;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.about-content h1 {
     text-align: center;
-    padding: 30px;
-    background: #f5f1eb;
-    font-family: 'Segoe UI', sans-serif;
+    font-size: 36px;
+    color: #1e293b;
+    margin-bottom: 15px;
 }
 
-.home h1 {
-    font-size: 48px;
-    color: #292524;
-    font-weight: 700;
-    letter-spacing: -1px;
-    margin-bottom: 12px;
+.about-line {
+    width: 70px;
+    height: 4px;
+    background-color: #38bdf8;
+    margin: 0 auto 40px;
+    border-radius: 10px;
 }
 
-.home h2 {
-    font-size: 20px;
-    color: #a47c62;
-    font-weight: 500;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+.about-content h2 {
+    color: #334155;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 span {
+    color: #0ea5e9;
+}
+
+.about-description {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+    text-align: justify;
+}
+
+.interest-title {
     margin-bottom: 25px;
 }
 
-.home p {
-    max-width: 520px;
-    font-size: 16px;
-    color: #625b55;
-    line-height: 2;
-    padding: 20px;
-    border-left: 3px solid #b89578;
-    background: #fffdf9;
-    border-radius: 5px;
+.interest-box {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
-.home h1:hover {
-    color: #a47c62;
-    transition: 0.3s ease;
+.interest-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
 }
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-color: #38bdf8;
+}
+
+.interest-card h3 {
+    color: #0284c7;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.interest-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
 
 @media (max-width: 600px) {
-    .home h1 {
-        font-size: 32px;
+
+    .about-container {
+        padding: 40px 20px;
     }
 
-    .home h2 {
-        font-size: 16px;
+    .about-content h1 {
+        font-size: 30px;
     }
 
-    .home p {
-        font-size: 14px;
+    .about-description {
+        font-size: 15px;
     }
+
+    .interest-box {
+        flex-direction: column;
+    }
+
 }
-

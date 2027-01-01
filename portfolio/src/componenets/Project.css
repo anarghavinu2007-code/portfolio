@@ -1,49 +1,93 @@
-
-.project {
+.education {
     min-height: 100vh;
-    padding: 70px 20px;
-    background: #fdfcfb;
+    background-color: #f8fafc;
+    padding: 60px 10%;
     font-family: Arial, sans-serif;
+}
+
+.education h1 {
     text-align: center;
-}
-
-.project h1 {
-    color: #333;
-    font-size: 34px;
-    font-weight: 500;
-    margin-bottom: 50px;
-}
-
-.project-item {
-    max-width: 450px;
-    margin: auto;
-    padding: 30px;
-    background: #ffffff;
-    border-radius: 5px;
-    border-top: 3px solid #9b83c5;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-}
-
-.project-item h2 {
-    color: #9b83c5;
-    font-size: 18px;
-    font-weight: 500;
+    color: #1e293b;
+    font-size: 36px;
     margin-bottom: 15px;
 }
 
-.project-item p {
-    color: #666;
+.edu-description {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 40px;
     font-size: 16px;
-    line-height: 1.6;
 }
+
+.education-timeline {
+    max-width: 700px;
+    margin: auto;
+    border-left: 3px solid #38bdf8;
+    padding-left: 30px;
+}
+
+.edu-item {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    position: relative;
+    transition: 0.3s;
+}
+
+.edu-item::before {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background-color: #0284c7;
+    border-radius: 50%;
+    left: -39px;
+    top: 30px;
+}
+
+.edu-item:hover {
+    transform: translateX(7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-color: #38bdf8;
+}
+
+.edu-item h2 {
+    color: #0284c7;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.edu-item h3 {
+    color: #334155;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.edu-item p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Responsive Design */
 
 @media (max-width: 600px) {
-    .project h1 {
-        font-size: 28px;
+
+    .education {
+        padding: 40px 20px;
     }
 
-    .project-item {
-        padding: 22px;
+    .education h1 {
+        font-size: 30px;
     }
+
+    .education-timeline {
+        padding-left: 20px;
+    }
+
+    .edu-item::before {
+        left: -29px;
+    }
+
 }
-

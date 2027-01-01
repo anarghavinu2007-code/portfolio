@@ -1,47 +1,86 @@
-
-.education {
+.education-container {
     min-height: 100vh;
-    padding: 60px 20px;
-    background: #f8f7fc;
-    font-family: 'Segoe UI', sans-serif;
-    text-align: center;
+    background-color: #f8fafc;
+    padding: 60px 10%;
+    font-family: Arial, sans-serif;
 }
 
-.education h1 {
+.education-container h1 {
+    text-align: center;
+    color: #1e293b;
     font-size: 36px;
-    color: #554477;
-    margin-bottom: 40px;
+    margin-bottom: 15px;
+}
+
+.education-line {
+    width: 70px;
+    height: 4px;
+    background-color: #38bdf8;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.education-description {
+    text-align: center;
+    color: #64748b;
+    margin: 25px 0 40px;
+    font-size: 16px;
+}
+
+.education-content {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
 .edu-item {
-    max-width: 500px;
-    margin: 20px auto;
-    padding: 20px;
-    background: white;
-    border-radius: 10px;
-    border: 1px solid #e8e1f2;
-}
-
-.edu-item h2 {
-    color: #8064a8;
-    font-size: 20px;
-    margin-bottom: 8px;
-}
-
-.edu-item p {
-    color: #777;
-    font-size: 15px;
-    margin: 0;
-    line-height: 1.6;
-}
-
-.edu-item:hover {
-    border-color: #b9a5d8;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
     transition: 0.3s;
 }
 
+.edu-item:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.edu-item h2 {
+    color: #0284c7;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.edu-item h3 {
+    color: #334155;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.edu-item p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+
 @media (max-width: 600px) {
-    .education h1 {
-        font-size: 28px;
+
+    .education-container {
+        padding: 40px 20px;
     }
+
+    .education-container h1 {
+        font-size: 30px;
+    }
+
+    .education-content {
+        grid-template-columns: 1fr;
+    }
+
 }
