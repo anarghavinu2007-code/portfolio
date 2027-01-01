@@ -5,7 +5,7 @@ import Skill from "./componenets/Skill.jsx";
 import Project from "./componenets/Project.jsx";
 import Contact from "./componenets/Contact.jsx";
 import{ BrowserRouter,Routes,Route }from 'react-router-dom'
-import Navbar from"./components/navbar.jsx";
+import Navbar from"./components/Navbar.jsx";
 
 
 function App(){
