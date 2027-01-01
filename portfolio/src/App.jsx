@@ -16,7 +16,7 @@ function App(){
       
       <Navbar/>
       <Routes>
-        <Route Path='/' element={<Home/>}/>
+        <Route path='/' element={<Home/>}/>
         <Route Path='/About' element={<About/>}/>
         <Route path='/Education' element={<Education/>}/>
         <Route path='/Skill' element={<Skill/>}/>
